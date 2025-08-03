@@ -1,0 +1,17 @@
+->shortcut to center vertically without using flexbox:
+line-height: (same as container height) ;
+
+-> Math.random()
+generates a random number between 0(inclusive) and 1(exclusive)
+[0,1)
+
+-> if we want a range of 9 numbers (inclusive) we do Math.random() * 9.
+
+-> if from 13 to 17, we do
+Math.floor (Math.random() * 5 ) + 13
+
+->colours in this project:
+511D43
+901E3E
+DC2525
+9BC09C
